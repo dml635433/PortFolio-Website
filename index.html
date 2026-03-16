@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#home" class="logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#case-studies">Case Studies</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-wrap">
+        <div class="hero-content">
+          <p class="hero-tag">Data Science | ML | Data Engineer</p>
+          <p class="hero-greeting">Hellow, I'm</p>
+          <h1 class="hero-title">Jitendra Kumar </h1>
+          <p class="hero-subtitle"> <span class="highlight">Aspiring Data Scientist</span></p>
+          <p class="hero-desc">
+            Aspiring Data Scientist skilled in Python, Machine Learning, Deep Learning, 
+            Statistics and Data Analysis. Passionate about solving real-world 
+            problems using data-driven insights.
+          </p>
+          <div class="hero-meta">
+           <!-- <span>Focused on: Python, ML, EDA</span>
+            <span>Open to: Internships & projects</span> -->
+          </div>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="resume.pdf" class="btn btn-outline" download>Download Resume</a>
+            <a href="#about" class="btn btn-outline">More about me</a>
+          </div>
+        </div>
+        <div class="hero-photo hero-photo-card">
+          <div class="hero-photo-inner">
+            <img src="jitu-img.jpeg" alt="Jitendra Kumar - Data Scientist">
+          </div>
+          <div class="hero-photo-tags">
+            <span class="photo-tag">Open to Work</span>
+            <span class="photo-tag">Data Science</span>
+            <span class="photo-tag">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+      <button class="scroll-hint" type="button" onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' });">
+        <span class="scroll-label">Scroll</span>
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-arrow" aria-hidden="true">↓</span>
+      </button>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Data Science ki taraf apna career build kar raha hoon. Mujhe data analyze karna, 
+              patterns dhoondhna aur machine learning models se practical solutions banane ka 
+              shauk hai.
+            </p>
+            <p>
+              Python, statistics, aur ML fundamentals par focus karte hue, real-world datasets 
+              par kaam karna chahta hoon — be it forecasting, classification, ya exploratory analysis.
+            </p>
+            <a href="#contact" class="link-arrow">
+              Let's connect
+              <span class="arrow-icon" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="about-visual">
+            <div class="stat-cards">
+              <div class="stat-card">
+                <span class="stat-num">Python</span>
+                <span class="stat-label">Primary Language</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ML & Stats</span>
+                <span class="stat-label">Focus Area</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Tools</h2>
+        <div class="skills-toolbar">
+          <div class="skills-search">
+            <span class="skills-search-icon">⌕</span>
+            <input id="skillSearch" type="search" placeholder="Search a skill (e.g., PySpark, Power BI, AWS)..." autocomplete="off">
+          </div>
+          <div class="skills-summary">
+            <span id="skillCount">0</span> skills
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="skill-head">
+              <h3><span class="skill-emoji">⌨</span>Languages</h3>
+              <span class="skill-badge">4</span>
+            </div>
+            <div class="skill-chips">
+              <span class="chip">Python</span>
+              <span class="chip">SQL</span>
+              <span class="chip">R</span>
+              <span class="chip">Scala</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <div class="skill-head">
+              <h3><span class="skill-emoji">🧠</span>Data Science & Machine Learning</h3>
+              <span class="skill-badge">7</span>
+            </div>
+            <div class="skill-chips">
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Deep Learning</span>
+              <span class="chip">Data Analysis</span>
+              <span class="chip">Statistics</span>
+              <span class="chip">EDA</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">Fundamentals of AI</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <div class="skill-head">
+              <h3><span class="skill-emoji">🧱</span>Data Engineering & Big Data</h3>
+              <span class="skill-badge">9</span>
+            </div>
+            <div class="skill-chips">
+              <span class="chip">Azure Databricks</span>
+              <span class="chip">PySpark</span>
+              <span class="chip">Kafka</span>
+              <span class="chip">Hive</span>
+              <span class="chip">Airflow</span>
+              <span class="chip">Snowflake</span>
+              <span class="chip">HBase</span>
+              <span class="chip">Sqoop</span>
+              <span class="chip">MapReduce</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <div class="skill-head">
+              <h3><span class="skill-emoji">📊</span>Data Visualization & BI</h3>
+              <span class="skill-badge">7</span>
+            </div>
+            <div class="skill-chips">
+              <span class="chip">Power BI</span>
+              <span class="chip">Tableau</span>
+              <span class="chip">Google Data Studio</span>
+              <span class="chip">Amazon QuickSight</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">Seaborn</span>
+              <span class="chip">Plotly</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <div class="skill-head">
+              <h3><span class="skill-emoji">☁</span>Cloud & Tools</h3>
+              <span class="skill-badge">6</span>
+            </div>
+            <div class="skill-chips">
+              <span class="chip">AWS</span>
+              <span class="chip">Google Cloud Platform</span>
+              <span class="chip">Jupyter Notebook</span>
+              <span class="chip">Excel</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-desc">Placeholders — aap apna internship / job experience later update kar lena.</p>
+        <div class="exp-grid">
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3>Data Science Intern (Placeholder)</h3>
+              <span class="exp-time">2026</span>
+            </div>
+            <p>Worked on EDA, baseline ML models and reporting dashboards for business metrics.</p>
+            <div class="case-tags">
+              <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">EDA</span>
+            </div>
+          </article>
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3>Freelance / Projects (Placeholder)</h3>
+              <span class="exp-time">2025–2026</span>
+            </div>
+            <p>Built small ML projects end-to-end: data prep, modeling, evaluation and insights.</p>
+            <div class="case-tags">
+              <span class="chip">ML</span><span class="chip">Visualization</span><span class="chip">Git</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">Random ML mini-projects (placeholders) — aap later apne GitHub links add kar dena.</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-icon">📉</div>
+            <h3>House Price Prediction</h3>
+            <p>Regression pipeline with feature engineering, cross-validation and error analysis.</p>
+            <a href="#" class="project-link">View project →</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">🤖</div>
+            <h3>Customer Churn Classification</h3>
+            <p>Binary classification with imbalance handling, ROC-AUC tracking and model explainability.</p>
+            <a href="#" class="project-link">View project →</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">🕵</div>
+            <h3>Spam Email Detection</h3>
+            <p>Text vectorization + ML classifier, precision/recall tuning for better filtering.</p>
+            <a href="#" class="project-link">View project →</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">🛒</div>
+            <h3>Product Recommendation</h3>
+            <p>Baseline recommender with similarity scoring and offline evaluation (MAP@K).</p>
+            <a href="#" class="project-link">View project →</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">📦</div>
+            <h3>Sales Forecasting</h3>
+            <p>Time-series forecasting with train/validation split and seasonal pattern analysis.</p>
+            <a href="#" class="project-link">View project →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-studies" class="case-studies">
+      <div class="container">
+        <h2 class="section-title">Case Studies</h2>
+        <p class="section-desc">5 placeholder case studies — aap baad me detail, dataset aur results update kar sakte ho.</p>
+        <div class="case-grid">
+          <article class="case-card">
+            <div class="case-kicker">Case Study 01</div>
+            <h3>Retail Sales Insights</h3>
+            <p>Problem → EDA → key drivers → actionable recommendations for sales growth.</p>
+            <div class="case-tags">
+              <span class="chip">EDA</span><span class="chip">SQL</span><span class="chip">Power BI</span>
+            </div>
+          </article>
+          <article class="case-card">
+            <div class="case-kicker">Case Study 02</div>
+            <h3>Credit Risk Modeling</h3>
+            <p>Build a risk score model and interpret factors affecting default probability.</p>
+            <div class="case-tags">
+              <span class="chip">ML</span><span class="chip">Statistics</span><span class="chip">Explainability</span>
+            </div>
+          </article>
+          <article class="case-card">
+            <div class="case-kicker">Case Study 03</div>
+            <h3>Customer Segmentation</h3>
+            <p>Segment customers and propose targeted strategies for each cohort.</p>
+            <div class="case-tags">
+              <span class="chip">Clustering</span><span class="chip">EDA</span><span class="chip">Visualization</span>
+            </div>
+          </article>
+          <article class="case-card">
+            <div class="case-kicker">Case Study 04</div>
+            <h3>Supply Chain Delay Analysis</h3>
+            <p>Identify bottlenecks, predict delays and propose operational improvements.</p>
+            <div class="case-tags">
+              <span class="chip">Time Series</span><span class="chip">ML</span><span class="chip">Dashboard</span>
+            </div>
+          </article>
+          <article class="case-card">
+            <div class="case-kicker">Case Study 05</div>
+            <h3>Sentiment Analysis for Reviews</h3>
+            <p>Analyze customer reviews and track sentiment trends over time.</p>
+            <div class="case-tags">
+              <span class="chip">NLP</span><span class="chip">ML</span><span class="chip">Plotly</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-desc">Placeholders — baad me aap apne real certificates ke naam/link update kar dena.</p>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-badge">Certificate</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>Machine Learning (Foundations)</h3>
+            <p>Supervised learning basics, evaluation metrics, model selection.</p>
+            <a class="project-link" href="#">Credential →</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-badge">Certificate</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>Python for Data Analysis</h3>
+            <p>Pandas, NumPy, data cleaning, feature preparation for ML pipelines.</p>
+            <a class="project-link" href="#">Credential →</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top">
+              <span class="cert-badge">Certificate</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>SQL for Analytics</h3>
+            <p>Joins, window functions, aggregation patterns and KPI reporting.</p>
+            <a class="project-link" href="#">Credential →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-text">Data Science roles, internships ya collaboration ke liye reach out karein.</p>
+        <div class="contact-links">
+          <a href="mailto:your.email@example.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <span>dsjitendrkumar@gmail.com</span>
+          </a>
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">LinkedIn</span>
+            <span>LinkedIn Profile</span>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">GitHub</span>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Jitendra Kumar · Built with HTML, CSS and curiosity for data.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
